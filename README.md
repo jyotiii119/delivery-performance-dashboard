@@ -47,8 +47,7 @@ Source: [Kaggle Dataset](https://www.kaggle.com/datasets/shashwatwork/dataco-sma
 - `Delivery_Performance_Dashboard.pbix` — Power BI dashboard
 - `Delivery_Performance_Dashboard.pdf` — PDF export
 - ## Dashboard Preview
-
-![Delivery Performance Dashboard](dashboard_preview.png)
+![Delivery Performance Dashboard](Screenshot%202026-12-03%20205717.png)
 
 ## Key Finding
 The SQL analysis shows that 57.29% of non-cancelled order-item records were marked as late deliveries.
